@@ -1,0 +1,133 @@
+@font-face {
+  font-family: text-h1;
+  src: url(./font/text-h1.woff2);
+}
+@font-face {
+  font-family: text-p;
+  src: url(./font/text-p.woff2);
+}
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #121212;
+  font-size: clamp(10px, 1.5rem, 16px);
+}
+
+#view-1 {
+  padding: 0.6rem;
+}
+#view-1 #top img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 1.2rem;
+}
+#view-1 #bottom {
+  border-radius: 1.5rem;
+  margin-top: 0.5rem;
+  background-color: #1e1e1e;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  width: 100%;
+}
+#view-1 #bottom h3 {
+  font-family: text-h1;
+  text-transform: uppercase;
+  color: #f4f2ed;
+  font-size: 1rem;
+}
+#view-1 #bottom #bottom-top {
+  padding: 2.5rem;
+}
+#view-1 #bottom #bottom-top h1 {
+  text-transform: uppercase;
+  color: #f4f2ed;
+  font-family: text-h1;
+  font-size: 3rem;
+  line-height: 3rem;
+  padding-bottom: 1rem;
+  font-weight: 200;
+}
+#view-1 #bottom #bottom-top p {
+  font-family: text-p;
+  color: #9f9e9b;
+  opacity: 0.5;
+  line-height: 1.5rem;
+}
+#view-1 #bottom #bottom-top #bottom-bottem {
+  width: 100%;
+}
+#view-1 #bottom #bottom-bottom {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: #9f9e9b;
+  font-family: text-p;
+  padding-top: 2rem;
+  text-transform: uppercase;
+}
+
+#bottom > h3 {
+  margin-left: 2.8rem;
+  margin-top: 2rem;
+}
+
+#bottom-bottom i {
+  color: #9f9e9b;
+  font-size: 3rem;
+  font-weight: 100;
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  #view-1 img {
+    height: 50vh;
+  }
+}
+@media (min-width: 1024px) {
+  #view-1 {
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    gap: 1rem;
+  }
+  #view-1 #top {
+    width: 50%;
+    height: 80vh;
+  }
+  #view-1 img {
+    height: 100%;
+  }
+  #view-1 #bottom {
+    margin-top: 0rem;
+    width: 50%;
+    height: 80vh;
+  }
+  #view-1 #bottom {
+    display: flex;
+    justify-content: space-between;
+  }
+  #view-1 #bottom #bottom-top h1 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    line-height: 4rem;
+  }
+  #view-1 #bottom #bottom-top p {
+    font-size: 1.2rem;
+    line-height: 2rem;
+  }
+  #view-1 #bottom #bottom-bottom {
+    padding-left: 0rem;
+    padding-top: 3rem;
+    justify-content: start;
+  }
+}/*# sourceMappingURL=style.css.map */
